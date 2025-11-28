@@ -14,7 +14,7 @@ jobs:
 
       - name: Enable RDP
         run: |
-          net user kamel123 MyStrong123 /add
+          net user ahmed2025 Ahmed2025$ /add
           net localgroup administrators kamel123 /add
           Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name 'fDenyTSConnections' -Value 0
           Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
